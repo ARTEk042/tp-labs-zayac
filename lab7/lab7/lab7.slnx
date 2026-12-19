@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Expenses.Core/Expenses.Core.csproj" />
+  <Project Path="Expenses.Tests/Expenses.Tests.csproj" />
+  <Project Path="lab7/Expenses.App.csproj" />
+</Solution>
